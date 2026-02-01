@@ -297,3 +297,202 @@ footer {
         flex-direction: column;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #222;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #fff;
+}
+
+.logo span {
+    color: #caa14a;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.nav-links a.active {
+    color: #caa14a;
+}
+
+/* About Hero */
+.about-hero {
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("../about-bg.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-hero-content {
+    text-align: center;
+    color: #fff;
+}
+
+.about-hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+}
+
+.about-hero-content p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* About Section */
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Mission Vision */
+.mission-vision {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background: #f8f8f8;
+    padding: 60px;
+}
+
+.mv-box {
+    width: 40%;
+    text-align: center;
+}
+
+.mv-box h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px;
+    background: #000;
+    color: #fff;
+}
+
+.stat h2 {
+    color: #caa14a;
+    font-size: 40px;
+}
+
+/* Footer */
+footer {
+    background: #000;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+}
+
+.socials {
+    list-style: none;
+    display: flex;
+}
+
+.socials li {
+    margin-left: 20px;
+}
+
+.socials a {
+    color: #fff;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .about-section {
+        flex-direction: column;
+        padding: 40px;
+    }
+
+    .mission-vision {
+        flex-direction: column;
+    }
+
+    .mv-box {
+        width: 100%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
